@@ -1,0 +1,62 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_name": "Nguyễn Minh Tuấn",
+    "phone": "0901234567",
+    "status": "Đang giao hàng",
+    "carrier": "Giao Hàng Nhanh",
+    "tracking_code": "GHN-882910",
+    "eta": "2026-12-15",
+    "total_vnd": 2450000,
+    "items": [
+      {
+        "sku": "KB-KEYCHRON-K2",
+        "name": "Bàn phím cơ Keychron K2 Pro",
+        "quantity": 1,
+        "price_vnd": 2450000
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_name": "Trần Thảo Vy",
+    "phone": "0912345678",
+    "status": "Đã giao thành công",
+    "carrier": "Viettel Post",
+    "tracking_code": "VTP-551029",
+    "eta": "2026-12-12",
+    "total_vnd": 1890000,
+    "items": [
+      {
+        "sku": "MS-LOGI-MX3S",
+        "name": "Chuột không dây Logitech MX Master 3S",
+        "quantity": 1,
+        "price_vnd": 1890000
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_name": "Lê Hoàng Nam",
+    "phone": "0987654321",
+    "status": "Đang đóng gói tại kho",
+    "carrier": "J&T Express",
+    "tracking_code": "JT-330194",
+    "eta": "2026-12-16",
+    "total_vnd": 1180000,
+    "items": [
+      {
+        "sku": "CHG-ANKER-65W",
+        "name": "Củ sạc nhanh Anker 735 GaNPrime 65W",
+        "quantity": 1,
+        "price_vnd": 890000
+      },
+      {
+        "sku": "CBL-ANKER-100W",
+        "name": "Cáp USB-C to USB-C Anker 100W 1.8m",
+        "quantity": 1,
+        "price_vnd": 290000
+      }
+    ]
+  }
+]

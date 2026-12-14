@@ -1,0 +1,47 @@
+[
+  {
+    "sku": "KB-KEYCHRON-K2",
+    "name": "Bàn phím cơ Keychron K2 Pro",
+    "category": "Bàn phím",
+    "price_vnd": 2450000,
+    "stock": 14,
+    "warehouse": "Kho TP.HCM",
+    "variants": ["Brown Switch", "Red Switch"]
+  },
+  {
+    "sku": "MS-LOGI-MX3S",
+    "name": "Chuột không dây Logitech MX Master 3S",
+    "category": "Chuột",
+    "price_vnd": 1890000,
+    "stock": 7,
+    "warehouse": "Kho TP.HCM",
+    "variants": ["Graphite", "Pale Gray"]
+  },
+  {
+    "sku": "HP-SONY-WH1000XM5",
+    "name": "Tai nghe chống ồn Sony WH-1000XM5",
+    "category": "Tai nghe",
+    "price_vnd": 6990000,
+    "stock": 0,
+    "warehouse": "Kho Hà Nội",
+    "variants": ["Đen", "Bạc"]
+  },
+  {
+    "sku": "CHG-ANKER-65W",
+    "name": "Củ sạc nhanh Anker 735 GaNPrime 65W",
+    "category": "Sạc & Cáp",
+    "price_vnd": 890000,
+    "stock": 23,
+    "warehouse": "Kho TP.HCM",
+    "variants": ["Đen"]
+  },
+  {
+    "sku": "HUB-UGREEN-6IN1",
+    "name": "Hub chuyển đổi Ugreen USB-C 6-in-1 4K HDMI",
+    "category": "Hub & Phụ kiện",
+    "price_vnd": 650000,
+    "stock": 11,
+    "warehouse": "Kho Hà Nội",
+    "variants": ["Xám Space Gray"]
+  }
+]
