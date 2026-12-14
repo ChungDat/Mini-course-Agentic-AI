@@ -1,0 +1,68 @@
+=== CÂU HỎI 1 ===
+User: Kiểm tra giúp mình đơn hàng ORD-1001 khi nào giao tới vậy?
+Classification: {"intent":"order_tracking","order_id":"ORD-1001","phone":null}
+Steps: 2/6 | Stop reason: completed
+--- Trace ---
+[Classify] intent=order_tracking, order_id=ORD-1001, phone=None
+[Step 1/6] Agent gọi tool: lookup_order({"order_id": "ORD-1001"})
+[Tool Result] lookup_order -> {"found": true, "orders": [{"order_id": "ORD-1001", "customer_name": "Nguyễn Minh Tuấn", "phone": "0901234567", "status": "Đang giao hàng", "carrier": "Giao Hàng Nhanh", "tracking_code": "GHN-882910", "eta": "2026-12-15", "total_vnd": 2450000, "items": [{"sku": "KB-KEYCHRON-K2", "name": "Bàn phím cơ Keychron K2 Pro", "quantity": 1, "price_vnd": 2450000}]}]}
+[Step 2/6] Agent trả lời trực tiếp (hoàn tất).
+--- Final Answer ---
+Chào anh/chị, đơn hàng **ORD-1001** của anh/chị Nguyễn Minh Tuấn hiện có thông tin như sau:
+
+- **Trạng thái:** Đang giao hàng
+- **Đơn vị vận chuyển:** Giao Hàng Nhanh
+- **Mã vận đơn:** GHN-882910
+- **Dự kiến giao:** **15/12/2026**
+- **Sản phẩm:** Bàn phím cơ Keychron K2 Pro (1 chiếc)
+- **Tổng tiền:** 2.450.000 VNĐ
+
+Anh/chị có thể theo dõi thêm tình trạng giao hàng qua mã vận đơn **GHN-882910** trên hệ thống của Giao Hàng Nhanh. Nếu quá ngày dự kiến mà chưa nhận được hàng, anh/chị vui lòng liên hệ lại để được hỗ trợ nhé!
+
+=== CÂU HỎI 2 ===
+User: Shop còn bàn phím cơ Keychron K2 Pro không và giá bao nhiêu?
+Classification: {"intent":"inventory_check","order_id":null,"phone":null}
+Steps: 2/6 | Stop reason: completed
+--- Trace ---
+[Classify] intent=inventory_check, order_id=None, phone=None
+[Step 1/6] Agent gọi tool: check_inventory({"query": "Keychron K2 Pro"})
+[Tool Result] check_inventory -> {"found": true, "products": [{"sku": "KB-KEYCHRON-K2", "name": "Bàn phím cơ Keychron K2 Pro", "category": "Bàn phím", "price_vnd": 2450000, "stock": 14, "warehouse": "Kho TP.HCM", "variants": ["Brown Switch", "Red Switch"]}]}
+[Step 2/6] Agent trả lời trực tiếp (hoàn tất).
+--- Final Answer ---
+Có sẵn ạ! **Bàn phím cơ Keychron K2 Pro** hiện còn **14 chiếc** tại kho TP.HCM.
+
+- **Giá:** 2.450.000₫
+- **Phiên bản:** Brown Switch, Red Switch
+
+Anh/chị cần hỗ trợ đặt hàng hoặc tư vấn thêm không ạ?
+
+=== CÂU HỎI 3 ===
+User: Mình muốn tra đơn theo số điện thoại 0987654321 và hỏi tai nghe Sony WH-1000XM5 còn hàng không?
+Classification: {"intent":"inventory_check","order_id":null,"phone":"0987654321"}
+Steps: 2/6 | Stop reason: completed
+--- Trace ---
+[Classify] intent=inventory_check, order_id=None, phone=0987654321
+[Step 1/6] Agent gọi tool: lookup_order({"phone": "0987654321"}), check_inventory({"query": "Sony WH-1000XM5"})
+[Tool Result] lookup_order -> {"found": true, "orders": [{"order_id": "ORD-1003", "customer_name": "Lê Hoàng Nam", "phone": "0987654321", "status": "Đang đóng gói tại kho", "carrier": "J&T Express", "tracking_code": "JT-330194", "eta": "2026-12-16", "total_vnd": 1180000, "items": [{"sku": "CHG-ANKER-65W", "name": "Củ sạc nhanh Anker 735 GaNPrime 65W", "quantity": 1, "price_vnd": 890000}, {"sku": "CBL-ANKER-100W", "name": "Cáp USB-C to USB-C Anker 100W 1.8m", "quantity": 1, "price_vnd": 290000}]}]}
+[Tool Result] check_inventory -> {"found": true, "products": [{"sku": "HP-SONY-WH1000XM5", "name": "Tai nghe chống ồn Sony WH-1000XM5", "category": "Tai nghe", "price_vnd": 6990000, "stock": 0, "warehouse": "Kho Hà Nội", "variants": ["Đen", "Bạc"]}]}
+[Step 2/6] Agent trả lời trực tiếp (hoàn tất).
+--- Final Answer ---
+Chào anh/chị, mình đã tra cứu giúp anh/chị như sau:
+
+**1. Đơn hàng của anh/chị (SĐT 0987654321):**
+- **Mã đơn:** ORD-1003
+- **Khách hàng:** Lê Hoàng Nam
+- **Trạng thái:** Đang đóng gói tại kho
+- **Đơn vị vận chuyển:** J&T Express (mã vận đơn: JT-330194)
+- **Dự kiến giao:** 16/12/2026
+- **Sản phẩm:**
+  - Củ sạc nhanh Anker 735 GaNPrime 65W × 1 — 890.000đ
+  - Cáp USB-C to USB-C Anker 100W 1.8m × 1 — 290.000đ
+- **Tổng thanh toán:** 1.180.000đ
+
+**2. Tồn kho Tai nghe Sony WH-1000XM5:**
+- **Giá bán:** 6.990.000đ
+- **Màu sắc có:** Đen, Bạc
+- **Tồn kho hiện tại:** **0 (hết hàng)** tại Kho Hà Nội
+
+Hiện tai nghe Sony WH-1000XM5 đang **hết hàng**. Anh/chị có thể để lại thông tin để mình ghi nhận và thông báo ngay khi có hàng về lại, hoặc mình có thể gợi ý một số mẫu tai nghe chống ồn khác đang còn sẵn. Anh/chị muốn mình hỗ trợ thêm gì không ạ?
